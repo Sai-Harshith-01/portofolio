@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Portfolio</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+        }
+        header {
+            background-color: blue;
+            color: rgb(189, 118, 26);
+            padding: 15px;
+            text-align: center;
+        }
+        nav ul {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            padding: 0;
+            margin: 0;
+            list-style: none;
+        }
+        nav li {
+            margin: 0 15px;
+        }
+        nav a {
+            color: rgb(155, 104, 37);
+            text-decoration: none;
+            font-weight: bold;
+        }
+        .container {
+            display: flex;
+            flex-wrap: wrap;
+            padding: 20px;
+            justify-content: center;
+        }
+        .card {
+            flex: 1 1 300px;
+            margin: 10px;
+            padding: 20px;
+            border: 1px solid black;
+            border-radius: 10px;
+            text-align: center;
+        }
+        footer {
+            background: black;
+            color: rgb(68, 52, 83);
+            text-align: center;
+            padding: 15px;
+            margin-top: 20px;
+        }
+
+        /* Small devices: full width cards */
+        @media (max-width: 600px) {
+            nav ul {
+                flex-direction: column;
+                align-items: center;
+            }
+            nav li {
+                margin: 10px 0;
+            }
+            .card {
+                flex: 1 1 100%;
+                max-width: 100%;
+            }
+        }
+
+        /* Medium devices: tablets/small desktops */
+        @media (min-width: 601px) and (max-width: 1024px) {
+            .card {
+                flex: 1 1 45%;
+                max-width: 45%;
+            }
+        }
+
+        /* Large devices: desktops and bigger screens */
+        @media (min-width: 1025px) {
+            .card {
+                flex: 1 1 30%;
+                max-width: 30%;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Harshith</h1>
+        <nav>
+            <ul>
+                <li><a href="#">About</a></li>
+                <li><a href="#">Home</a></li>
+                <li><a href="#">Hello</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <div class="container">
+            <div class="card">Project 1</div>
+            <div class="card">Project 2</div>
+            <div class="card">Project 3</div>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; Harshith Technologies</p>
+    </footer>
+</body>
+</html>
